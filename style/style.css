@@ -409,6 +409,46 @@ a {
   background-color: none;
 }
 
+/* popups and tooltip thingy */
+.popup-parent {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.popup-hover {
+  margin: auto;
+  width: 100dvw;
+}
+.popup-hover img {
+  max-width: 25px;
+}
+
+.popup-box {
+  visibility: hidden;
+  opacity: 0;
+  width: 200px;
+  background-color: var(--bg-main-clear);
+  backdrop-filter: blur(var(--blur-light));
+  background-image: linear-gradient(var(--bg-main), var(--clear));  
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  position: absolute;
+  transform: translateY(-100%);
+  right: 125%;
+  z-index: 10;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.popup-parent:hover .popup-box {
+  visibility: visible;
+  opacity: 1;
+}
+
+
 /* setting actions */
 /* open setting button */
 .setting-toggler {
