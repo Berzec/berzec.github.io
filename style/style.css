@@ -419,6 +419,7 @@ a {
 .popup-hover {
   margin: auto;
   width: 100dvw;
+  padding: var(--spacing-small);
 }
 .popup-hover img {
   max-width: 25px;
@@ -427,19 +428,19 @@ a {
 .popup-box {
   visibility: hidden;
   opacity: 0;
-  width: 200px;
+  width: fit-content;
+  min-width: 125px;
   background-color: var(--bg-main-clear);
   backdrop-filter: blur(var(--blur-light));
   background-image: linear-gradient(var(--bg-main), var(--clear));  
-  color: #fff;
+  color: var(--text-card);
   text-align: center;
-  padding: 10px;
-  border-radius: 6px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  padding: var(--spacing-small);
+  border-radius: var(--radius-circle);
   position: absolute;
-  transform: translateY(-100%);
+  top: -10%;
   right: 125%;
-  z-index: 10;
+  z-index: 100000;
   transition: opacity 0.3s ease, visibility 0.3s ease;
 }
 
@@ -1145,7 +1146,7 @@ a {
   color: var(--text-link);
   text-decoration: none;
   width: 200px;
-  padding-right: var(--spacing);
+  margin-right: var(--spacing);
   margin-left: var(--spacing);
 }
 
